@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abhishek — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a class="nav-logo" href="#">Abhishek<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-dark nav-cta">Hire me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="dot"></span> Available for freelance
+        </div>
+        <h1 class="hero-title">
+          Full-Stack<br>
+          <em>Developer</em> &amp;<br>
+          Designer.
+        </h1>
+        <p class="hero-desc">
+          Full-Stack Developer Intern skilled in developing modern, responsive web applications.
+          I enjoy turning ideas into real products and am always learning new technologies to build better and smarter solutions.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-dark">View work &rarr;</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <svg viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- head -->
+          <circle cx="100" cy="72" r="38" fill="#e8e6df"/>
+          <circle cx="100" cy="66" r="18" fill="#2d5be3" opacity="0.18"/>
+          <ellipse cx="100" cy="66" rx="9" ry="11" fill="#2d5be3" opacity="0.45"/>
+          <!-- body / shoulders -->
+          <path d="M44 170 C44 136 156 136 156 170" fill="#e8e6df"/>
+          <!-- laptop -->
+          <rect x="64" y="128" width="72" height="42" rx="5" fill="#ffffff" stroke="#d0cdc5" stroke-width="1.5"/>
+          <rect x="69" y="133" width="62" height="30" rx="3" fill="#2d5be3" opacity="0.1"/>
+          <!-- code lines -->
+          <rect x="75" y="138" width="28" height="2.5" rx="1.2" fill="#2d5be3" opacity="0.55"/>
+          <rect x="75" y="144" width="48" height="2.5" rx="1.2" fill="#aaa" opacity="0.4"/>
+          <rect x="75" y="150" width="18" height="2.5" rx="1.2" fill="#e33b2d" opacity="0.5"/>
+          <rect x="75" y="156" width="38" height="2.5" rx="1.2" fill="#aaa" opacity="0.35"/>
+          <!-- base -->
+          <rect x="52" y="170" width="96" height="5" rx="2.5" fill="#d0cdc5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="two-col">
+
+        <div class="reveal">
+          <p class="label">About me</p>
+
+          <h2 class="section-title">I build things<br>for the web</h2>
+          <p class="body-text" style="margin-top:1rem;">
+            Hey! I'm Abhishek, a Full-Stack Developer Intern with a passion for building responsive and scalable web applications.
+            I’ve worked on multiple projects during my internship, gaining practical experience in real-world development.
+          </p>
+          <p class="body-text" style="margin-top:.75rem;">
+            I enjoy turning ideas into functional products, focusing on clean code, performance, and user experience.
+            Currently exploring new technologies and improving my development skills every day.
+          </p>
+
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <div class="stat-num">5+</div>
+              <div class="stat-lbl">Projects Completed</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">10+</div>
+              <div class="stat-lbl">Technologies Learned</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">1+</div>
+              <div class="stat-lbl">Internship</div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="reveal">
+          <p class="label">Skills</p>
+          <h3 class="skills-heading">Tech I work with</h3>
+          <div class="chips">
+            <span class="chip">MongoDB</span>
+            <span class="chip">Express.js</span>
+            <span class="chip">React</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Django</span>
+            <span class="chip">Flask</span>
+            <span class="chip">Laravel</span>
+            <span class="chip">PHP</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Python</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">Git</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <p class="label">Selected work</p>
+          <h2 class="section-title">Recent Projects</h2>
+        </div>
+        <a href="#contact" class="btn btn-outline">All projects &rarr;</a>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="card reveal">
+          <div class="card-thumb">&#128722;</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Stripe</span>
+            </div>
+            <h3 class="card-title">ShopFlow</h3>
+            <p class="card-desc">High-performance e-commerce platform with AI recommendations and real-time inventory. Handles 10k+ daily transactions.</p>
+            <a class="card-link" href="#">View project &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-thumb">&#128202;</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">React</span>
+              <span class="tag">D3.js</span>
+            </div>
+            <h3 class="card-title">DataViz Dashboard</h3>
+            <p class="card-desc">Real-time analytics dashboard with custom visualizations for enterprise data teams.</p>
+            <a class="card-link" href="#">View project &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-thumb">&#129302;</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Python</span>
+              <span class="tag">LLM</span>
+            </div>
+            <h3 class="card-title">AI Chat Assistant</h3>
+            <p class="card-desc">LLM-powered assistant with context memory and multi-modal support integrated into a SaaS platform.</p>
+            <a class="card-link" href="#">View project &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-thumb">&#128179;</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Fintech</span>
+            </div>
+            <h3 class="card-title">PayFlow API</h3>
+            <p class="card-desc">Secure PCI-compliant payments API with fraud detection, processing $2M+ monthly.</p>
+            <a class="card-link" href="#">View project &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-thumb">&#127912;</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">WebGL</span>
+              <span class="tag">Canvas</span>
+            </div>
+            <h3 class="card-title">SketchBoard</h3>
+            <p class="card-desc">Collaborative canvas tool built with WebGL and CRDT for real-time multi-user editing.</p>
+            <a class="card-link" href="#">View project &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-thumb">&#128241;</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag">React Native</span>
+              <span class="tag">Firebase</span>
+            </div>
+            <h3 class="card-title">FitTrack App</h3>
+            <p class="card-desc">Cross-platform fitness tracking app with workout plans, progress graphs, and social challenges.</p>
+            <a class="card-link" href="#">View project &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-white">
+    <div class="container">
+      <div class="reveal">
+        <p class="label">What I do</p>
+        <h2 class="section-title">Services</h2>
+        <p class="body-text" style="margin-top:.5rem;max-width:440px;"> Building and learning full-stack web development through real-world projects.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service reveal">
+          <div class="service-num">01</div>
+          <div class="service-icon">&#9889;</div>
+          <h3>Frontend Development</h3>
+          <p>Creating responsive and user-friendly interfaces using React, HTML, CSS, and JavaScript.
+        Focused on clean design and smooth user experience.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service-num">02</div>
+          <div class="service-icon">&#128295;</div>
+          <h3>Backend Development</h3>
+          <p> Building backend systems and REST APIs using Node.js, Django, Flask, and Laravel.
+        Working with databases like MongoDB and MySQL.</p>
+        </div>
+        <div class="service reveal">
+          <div class="service-num">03</div>
+          <div class="service-icon">&#127919;</div>
+          <h3>Full-Stack Projects</h3>
+          <p> Developing complete web applications from frontend to backend.
+        Continuously learning and improving through hands-on projects and internship experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="two-col">
+
+        <div class="reveal">
+          <p class="label">Let's connect</p>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="body-text" style="margin-top:1rem;margin-bottom:2rem;">
+            I'm always open to learning opportunities, internships, and collaborations.
+            Feel free to reach out — I'd love to connect and grow together.
+          </p>
+          <div class="contact-list">
+            <a class="contact-row" href="mailto:abhishekaydv01@gmail.com">
+              <div class="c-icon">&#9993;</div>
+              abhishekaydv01@gmail.com
+            </a>
+            <div class="contact-row">
+              <div class="c-icon">&#128205;</div>
+              Mumbai, India — Open to Remote Opportunities
+            </div>
+            <a class="contact-row" href="https://www.linkedin.com/in/abhishek-yadav-8459b6281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+
+              <div class="c-icon">&#128279;</div>
+              linkedin.com/in/abhishek-yadav
+            </a>
+
+            <a class="contact-row" href="https://github.com/iamaabhishek">
+              <div class="c-icon">&#128029;</div>
+              github.com/iamaabhishek
+            </a>
+
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First name</label>
+                <input type="text" id="fname" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last name</label>
+                <input type="text" id="lname" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Project inquiry..." required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <div id="formMsg" class="form-msg" style="display:none;"></div>
+            <button type="submit" id="submitBtn" class="btn btn-dark btn-full">
+              Send Message &rarr;
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Abhishek. Built with care.</span>
+      <div class="footer-links">
+        <a href="https://github.com/iamaabhishek" >GitHub</a>
+        <a href="https://www.linkedin.com/in/abhishek-yadav-8459b6281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" >LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
